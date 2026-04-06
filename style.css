@@ -1,0 +1,151 @@
+/* ===== GLOBAL ===== */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background: rgba(15, 23, 42, 0.9);
+}
+
+.navbar a {
+  color: white !important;
+  font-weight: 500;
+}
+
+/* ===== HERO ===== */
+.hero {
+  height: 100vh;
+  background: linear-gradient(135deg, #1e3a8a, #9333ea, #0ea5e9);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== PROFILE IMAGE ===== */
+.profile-img {
+  width: 150px;
+  border-radius: 50%;
+  border: 4px solid white;
+  box-shadow: 0 0 20px rgba(255,255,255,0.3);
+  transition: 0.3s;
+}
+
+.profile-img:hover {
+  transform: scale(1.1);
+}
+
+/* ===== SOCIAL ICONS (FIXED & VISIBLE) ===== */
+.social {
+  margin-top: 15px;
+}
+
+.social a {
+  margin: 10px;
+  display: inline-block;
+}
+
+.social i {
+  font-size: 28px;
+  padding: 12px;
+  border-radius: 50%;
+  color: white;
+  transition: 0.3s;
+}
+
+/* LinkedIn */
+.social a:nth-child(1) i {
+  background: #0077b5;
+}
+
+/* GitHub */
+.social a:nth-child(2) i {
+  background: #333;
+}
+
+/* Hover */
+.social i:hover {
+  transform: scale(1.2);
+  box-shadow: 0 0 15px rgba(255,255,255,0.6);
+}
+
+/* ===== SECTIONS ===== */
+.section {
+  padding: 80px;
+  text-align: center;
+}
+
+/* ===== ABOUT ===== */
+#about {
+  background: #1e293b;
+}
+
+/* ===== SKILLS ===== */
+#skills {
+  background: #0f172a;
+}
+
+.skill-box {
+  width: 60%;
+  margin: auto;
+  margin-bottom: 25px;
+  text-align: left;
+}
+
+.skill-box span {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #e2e8f0;
+}
+
+/* Bars */
+.bar {
+  height: 12px;
+  background: #334155;
+  border-radius: 10px;
+}
+
+.bar div {
+  height: 12px;
+  background: linear-gradient(to right, #22c55e, #3b82f6);
+  border-radius: 10px;
+}
+
+/* ===== PROJECTS ===== */
+#projects {
+  background: #1e293b;
+}
+
+.project-card {
+  background: #0f172a;
+  padding: 20px;
+  margin: 15px auto;
+  width: 60%;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+}
+
+/* ===== CONTACT ===== */
+.contact {
+  background: linear-gradient(135deg, #1e3a8a, #9333ea);
+}
+
+/* ===== HEADINGS ===== */
+h1, h2 {
+  font-weight: bold;
+}
+
+/* ===== SCROLL ===== */
+html {
+  scroll-behavior: smooth;
+}
